@@ -1,29 +1,23 @@
-<!doctype html><meta charset=utf-8>
-<link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@400&family=Inter+Tight:wght@500;600&display=block" rel=stylesheet>
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=tokens.css>
 <style>
-:root{--card:#f6f3ed;--line:#e2dacd;--fg:#12110f;--muted:#6e6862;--accent:#c43f23}
-.dark{--card:#1b1917;--line:#2c2926;--fg:#f6f3ed;--muted:#a9a19a;--accent:#e4633f}
-*{box-sizing:border-box;margin:0}html,body{background:transparent;width:1278px}
-.row{display:grid;grid-template-columns:619px 619px;gap:40px;height:220px;color:var(--fg)}
-.row.web{height:520px}
-.c{height:196px;border:2px solid var(--line);border-radius:24px;background:var(--card);overflow:hidden}
-.app{display:flex;align-items:center;gap:28px;padding:0 32px}
-.app img{width:132px;height:132px;border-radius:30px;flex:none}
-i,p{text-wrap:balance}
-b{display:block;font:400 44px/1.1 'Stack Sans Notch';letter-spacing:-.03em}
-i{display:block;font-style:normal;font:normal 500 30px/1.25 'Inter Tight';color:var(--muted);margin-top:10px}
-.web .c{height:496px;display:flex;flex-direction:column}
-.shot{height:296px;border-bottom:2px solid var(--line);overflow:hidden;display:flex;background:var(--line);gap:2px}
+.row{display:grid;grid-template-columns:415px 415px;gap:16px;height:120px;color:var(--ink)}.row.web{height:320px}
+.c{height:104px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);overflow:hidden}
+.app{display:flex;align-items:center;gap:16px;padding:0 20px}
+.app img{width:64px;height:64px;border-radius:14.4px;flex:none}
+b{display:block;font:var(--h6);letter-spacing:-.02em}
+i{display:block;font:var(--body);color:var(--ink-2);margin-top:4px}
+.web .c{height:304px;display:flex;flex-direction:column}
+.shot{height:199px;border-bottom:1px solid var(--line);overflow:hidden;display:flex;background:var(--line);gap:1px}
 .shot img{flex:1;min-width:0;height:100%;object-fit:cover;object-position:top left}
-.t{padding:28px 32px}
-.stack{width:1278px;height:440px;border:2px solid var(--line);border-radius:24px;background:var(--card);color:var(--fg);display:grid;grid-template-columns:1fr 1fr}
-.stack div{padding:32px 40px}.stack div:nth-child(odd){border-right:2px solid var(--line)}.stack div:nth-child(-n+2){border-bottom:2px solid var(--line)}
-.stack i{margin:0 0 12px;font-weight:600;font-size:28px;color:var(--accent)}.stack p{font:400 34px/1.3 'Stack Sans Notch';letter-spacing:-.02em}
+.t{padding:20px}
+.stack{height:232px;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);color:var(--ink);display:grid;grid-template-columns:1fr 1fr}
+.stack div{padding:20px}.stack div:nth-child(odd){border-right:1px solid var(--line)}.stack div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.stack .label{color:var(--accent-text);margin-bottom:8px}.stack p+p{font:var(--body);text-wrap:balance}
 </style><body>
 <div class=row><div class="c app"><img src=img/odolog.png><p><b>Odolog</b><i>Car maintenance and cost log</i></div><div class="c app"><img src=img/doodlumi.png><p><b>DoodLumi</b><i>Offline drawing for ages 2 to 6</i></div></div>
 <div class=row><div class="c app"><img src=img/prism.png><p><b>Prism</b><i>Light and mirror puzzle</i></div><div class="c app"><img src=img/atlantis-rising.png><p><b>Atlantis Rising</b><i>Underwater city builder, made in Unity</i></div></div>
 <div class=row><div class="c app"><img src=img/card-zone.png><p><b>Card Zone</b><i>Solitaire and classic card games</i></div><div class="c app"><img src=img/lamplight-words.png><p><b>Lamplight Words</b><i>A crossword that starts in the dark</i></div></div>
-<div class="row web"><div class=c><div class=shot><img src=img/mezario.webp></div><div class=t><b>mezario.com</b><i>Studio site and template store, built with Next.js and TypeScript</i></div></div>
+<div class="row web"><div class=c><div class=shot><img src=img/mezario.webp></div><div class=t><b>mezario.com</b><i>Studio site and template store, built with Next.js</i></div></div>
 <div class=c><div class=shot><img src=img/template-a.webp><img src=img/template-b.webp><img src=img/template-c.webp></div><div class=t><b>200+ templates</b><i>Official Framer and Webflow partner, through Mezario</i></div></div></div>
-<div class=stack><div><i>Web</i><p>TypeScript, React, Next.js, Tailwind CSS, PHP, Laravel, WordPress</div><div><i>Apps and games</i><p>Swift, SwiftUI, Unity, C#</div><div><i>Backend and hosting</i><p>Supabase, PostgreSQL, Cloudflare, Vercel, Linux servers</div><div><i>Design and no-code</i><p>Figma, Framer, Webflow</div></div>
+<div class=stack><div><p class=label>( Web )<p>TypeScript, React, Next.js, Tailwind CSS, PHP, Laravel, WordPress</div><div><p class=label>( Apps and games )<p>Swift, SwiftUI, Unity, C#</div><div><p class=label>( Backend and hosting )<p>Supabase, PostgreSQL, Cloudflare, Vercel, Linux servers</div><div><p class=label>( Design and no-code )<p>Figma, Framer, Webflow</div></div>
 <script>if(location.hash=='#dark')document.documentElement.className='dark'</script>

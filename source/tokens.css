@@ -1,0 +1,7 @@
+/* Mezario tokens, copied from MezarioSite/web/src/app/globals.css. 846px is the README width on GitHub, so 1px here is 1px there. */
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@400&family=Inter+Tight:wght@400;500&family=DM+Mono&display=block');
+:root{--paper:#f5f4f0;--line:#deddda;--ink:#111;--ink-2:#575757;--accent:#ff5206;--accent-text:#bd3900;
+--h3:400 48px/1.1 'Stack Sans Notch';--h6:400 24px/1.2 'Stack Sans Notch';--body:400 16px/1.5 'Inter Tight';--label:400 14px/1.5 'DM Mono';--radius:8px}
+.dark{--paper:#111;--line:#2f2f2f;--ink:#f5f4f0;--ink-2:#a3a3a3;--accent-text:#ff5206}
+*{box-sizing:border-box;margin:0}html,body{background:transparent;width:846px;-webkit-font-smoothing:antialiased}
+.label{font:var(--label);text-transform:uppercase;color:var(--ink-2)}
