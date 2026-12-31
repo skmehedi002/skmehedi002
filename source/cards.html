@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@500;600&display=block" rel=stylesheet>
+<style>
+:root{--card:#f6f3ed;--line:#e2dacd;--fg:#12110f;--muted:#6e6862;--accent:#c43f23}
+.dark{--card:#1b1917;--line:#2c2926;--fg:#f6f3ed;--muted:#a9a19a;--accent:#e4633f}
+*{box-sizing:border-box;margin:0}html,body{background:transparent;width:1278px}
+.row{display:grid;grid-template-columns:619px 619px;gap:40px;height:220px;color:var(--fg)}
+.row.web{height:520px}
+.c{height:196px;border:2px solid var(--line);border-radius:24px;background:var(--card);overflow:hidden}
+.app{display:flex;align-items:center;gap:28px;padding:0 32px}
+.app img{width:132px;height:132px;border-radius:30px;flex:none}
+i,p{text-wrap:balance}
+b{display:block;font:400 56px/1 'Instrument Serif';letter-spacing:-.01em}
+i{display:block;font:500 30px/1.25 Archivo;color:var(--muted);margin-top:10px}
+.web .c{height:496px;display:flex;flex-direction:column}
+.shot{height:296px;border-bottom:2px solid var(--line);overflow:hidden;display:flex;background:var(--line);gap:2px}
+.shot img{flex:1;min-width:0;height:100%;object-fit:cover;object-position:top left}
+.t{padding:28px 32px}
+.stack{width:1278px;height:440px;border:2px solid var(--line);border-radius:24px;background:var(--card);color:var(--fg);display:grid;grid-template-columns:1fr 1fr}
+.stack div{padding:32px 40px}.stack div:nth-child(odd){border-right:2px solid var(--line)}.stack div:nth-child(-n+2){border-bottom:2px solid var(--line)}
+.stack i{margin:0 0 12px;font-weight:600;font-size:28px;color:var(--accent)}.stack p{font:400 46px/1.12 'Instrument Serif'}
+</style><body>
+<div class=row><div class="c app"><img src=img/odolog.png><p><b>Odolog</b><i>Car maintenance and cost log</i></div><div class="c app"><img src=img/doodlumi.png><p><b>DoodLumi</b><i>Offline drawing for ages 2 to 6</i></div></div>
+<div class=row><div class="c app"><img src=img/prism.png><p><b>Prism</b><i>Light and mirror puzzle</i></div><div class="c app"><img src=img/atlantis-rising.png><p><b>Atlantis Rising</b><i>Underwater city builder, made in Unity</i></div></div>
+<div class=row><div class="c app"><img src=img/card-zone.png><p><b>Card Zone</b><i>Solitaire and classic card games</i></div><div class="c app"><img src=img/lamplight-words.png><p><b>Lamplight Words</b><i>A crossword that starts in the dark</i></div></div>
+<div class="row web"><div class=c><div class=shot><img src=img/mezario.webp></div><div class=t><b>mezario.com</b><i>Studio site and template store, built with Next.js and TypeScript</i></div></div>
+<div class=c><div class=shot><img src=img/template-a.webp><img src=img/template-b.webp><img src=img/template-c.webp></div><div class=t><b>200+ templates</b><i>Official Framer and Webflow partner, through Mezario</i></div></div></div>
+<div class=stack><div><i>Web</i><p>TypeScript, React, Next.js, Tailwind CSS, PHP, Laravel, WordPress</div><div><i>Apps and games</i><p>Swift, SwiftUI, Unity, C#</div><div><i>Backend and hosting</i><p>Supabase, PostgreSQL, Cloudflare, Vercel, Linux servers</div><div><i>Design and no-code</i><p>Figma, Framer, Webflow</div></div>
+<script>if(location.hash=='#dark')document.documentElement.className='dark'</script>
